@@ -10,6 +10,7 @@ on:
     - cron: '17 3 * * *'      # daily refresh of the visit / download statistics
     - cron: '5 19 * * *'      # 20:05 Algeria: show videos published at 20:00 (data/video_schedule.json)
     - cron: '5 20 * * *'      # 21:05 Algeria: Shorts published at 21:00
+    - cron: '5 21 * * *'      # 22:05 Algeria: «أجب بذكاء» Shorts staggered one hour apart (20:00/21:00/22:00)
 permissions:
   contents: write
 concurrency:
