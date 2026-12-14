@@ -1231,6 +1231,39 @@
    ]
   },
   {
+   "slug": "ajib-arab",
+   "title": "أجِبْ بذكاء · اللغة العربية",
+   "status": "متاحة",
+   "count": 1,
+   "icon": "book",
+   "hue": 215,
+   "shorts": true,
+   "poster": "assets/videos/ajib-arab-01.jpg",
+   "desc": "سلسلة فيديوهات قصيرة (Shorts): تلميحةٌ واحدةٌ في كلّ حلقة، تُعلّمُك كيف تُجيبُ عن سؤالٍ شائعٍ في امتحان اللغة العربية وآدابها للبكالوريا.",
+   "tags": [
+    "اللغة العربية",
+    "فيديوهات قصيرة",
+    "كل الشعب"
+   ],
+   "url": "https://www.youtube.com/playlist?list=PLBH_h3iSlQ0s",
+   "page": "videos/ajib-arab/",
+   "launched": "ديسمبر 2026",
+   "launch_note": "حلقاتٌ جديدة على الساعة 21:00 (بتوقيت الجزائر) فورَ دراسةِ الدرسِ في القسم.",
+   "hide_until_live": true,
+   "episodes": [
+    {
+     "n": 1,
+     "id": "g3iGwLfC9GM",
+     "title": "أعرِبْ ما تحته خطّ",
+     "date": "15 ديسمبر 2026",
+     "dur": "0:59",
+     "poster": "assets/videos/ajib-arab-01.jpg",
+     "desc": "الوظيفة، ثمّ الحالةُ الإعرابيّة، ثمّ العلامةُ وسببُها",
+     "quote": "الوظيفة… ثمّ الحالة… ثمّ العلامةُ وسببُها."
+    }
+   ]
+  },
+  {
    "slug": "math-2023",
    "title": "حلول مواضيع البكالوريا بالفيديو — الرياضيات",
    "status": "متاحة",
@@ -1245,7 +1278,7 @@
     "آداب وفلسفة",
     "لغات أجنبية"
    ],
-   "url": "https://www.youtube.com/@MajmaaBAC/playlists",
+   "url": "https://www.youtube.com/playlist?list=PLBH_h3iSlQ0s",
    "page": "videos/math-2023/",
    "launched": "نوفمبر 2026",
    "hide_until_live": true,
