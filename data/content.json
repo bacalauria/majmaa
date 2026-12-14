@@ -1220,10 +1220,10 @@
    "episodes": [
     {
      "n": 1,
-     "id": "qT4hng7kuEs",
+     "id": "qACF3vynlt4",
      "title": "حلِّلِ المنحنى",
      "date": "14 ديسمبر 2026",
-     "dur": "0:56",
+     "dur": "0:55",
      "poster": "assets/videos/ajib-svt-01.jpg",
      "desc": "قسِّمْ إلى مراحل، وصِفْ كلَّ مرحلةٍ بالقيمِ والوحدات، ثمّ استنتجْ",
      "quote": "صِفْ بالقيمِ والوحدات… ثمّ استنتجْ."
@@ -1253,13 +1253,178 @@
    "episodes": [
     {
      "n": 1,
-     "id": "g3iGwLfC9GM",
+     "id": "8A8n0KCJGtQ",
      "title": "أعرِبْ ما تحته خطّ",
      "date": "15 ديسمبر 2026",
      "dur": "0:59",
      "poster": "assets/videos/ajib-arab-01.jpg",
      "desc": "الوظيفة، ثمّ الحالةُ الإعرابيّة، ثمّ العلامةُ وسببُها",
      "quote": "الوظيفة… ثمّ الحالة… ثمّ العلامةُ وسببُها."
+    }
+   ]
+  },
+  {
+   "slug": "ajib-eng",
+   "title": "أجِبْ بذكاء · اللغة الإنجليزية",
+   "status": "متاحة",
+   "count": 1,
+   "icon": "globe",
+   "hue": 215,
+   "shorts": true,
+   "poster": "assets/videos/ajib-eng-01.jpg",
+   "desc": "سلسلة فيديوهات قصيرة (Shorts): تلميحةٌ واحدةٌ في كلّ حلقة، مشروحةٌ بالعربية، تُعلّمُك كيف تُجيبُ عن سؤالٍ شائعٍ في امتحان اللغة الإنجليزية للبكالوريا.",
+   "tags": [
+    "اللغة الإنجليزية",
+    "فيديوهات قصيرة",
+    "كل الشعب"
+   ],
+   "url": "https://www.youtube.com/playlist?list=PLFUPC5xV9D4I",
+   "page": "videos/ajib-eng/",
+   "launched": "ديسمبر 2026",
+   "launch_note": "حلقاتٌ جديدة على الساعة 21:00 (بتوقيت الجزائر) فورَ دراسةِ الدرسِ في القسم.",
+   "hide_until_live": true,
+   "episodes": [
+    {
+     "n": 1,
+     "id": "nzCgzBSWfxE",
+     "title": "نطقُ ed",
+     "date": "16 ديسمبر 2026",
+     "dur": "0:58",
+     "poster": "assets/videos/ajib-eng-01.jpg",
+     "desc": "بعد t/d ← /ɪd/ · بعد صوتٍ مهموس ← /t/ · غيرُ ذلك ← /d/",
+     "quote": "اسمعِ الصوتَ الأخير… لا الحرفَ الأخير."
+    }
+   ]
+  },
+  {
+   "slug": "ajib-fr",
+   "title": "أجِبْ بذكاء · اللغة الفرنسية",
+   "status": "متاحة",
+   "count": 1,
+   "icon": "globe",
+   "hue": 215,
+   "shorts": true,
+   "poster": "assets/videos/ajib-fr-01.jpg",
+   "desc": "سلسلة فيديوهات قصيرة (Shorts): تلميحةٌ واحدةٌ في كلّ حلقة، مشروحةٌ بالعربية، تُعلّمُك كيف تُجيبُ عن سؤالٍ شائعٍ في امتحان اللغة الفرنسية للبكالوريا.",
+   "tags": [
+    "اللغة الفرنسية",
+    "فيديوهات قصيرة",
+    "كل الشعب"
+   ],
+   "url": "https://www.youtube.com/playlist?list=PLdz7h8AhgHoY",
+   "page": "videos/ajib-fr/",
+   "launched": "ديسمبر 2026",
+   "launch_note": "حلقاتٌ جديدة على الساعة 21:00 (بتوقيت الجزائر) فورَ دراسةِ الدرسِ في القسم.",
+   "hide_until_live": true,
+   "episodes": [
+    {
+     "n": 1,
+     "id": "nzobMkUVaEI",
+     "title": "Vrai ou faux",
+     "date": "17 ديسمبر 2026",
+     "dur": "0:48",
+     "poster": "assets/videos/ajib-fr-01.jpg",
+     "desc": "الحُكم (Vrai / Faux) + جملةٌ من النصّ بين مزدوجتين",
+     "quote": "الحُكم… ثمّ الدليلُ من النصّ."
+    }
+   ]
+  },
+  {
+   "slug": "ajib-hg",
+   "title": "أجِبْ بذكاء · التاريخ والجغرافيا",
+   "status": "متاحة",
+   "count": 1,
+   "icon": "compass",
+   "hue": 215,
+   "shorts": true,
+   "poster": "assets/videos/ajib-hg-01.jpg",
+   "desc": "سلسلة فيديوهات قصيرة (Shorts): تلميحةٌ واحدةٌ في كلّ حلقة، تُعلّمُك كيف تُجيبُ عن سؤالٍ شائعٍ في امتحان التاريخ والجغرافيا للبكالوريا.",
+   "tags": [
+    "التاريخ والجغرافيا",
+    "فيديوهات قصيرة",
+    "كل الشعب"
+   ],
+   "url": "https://www.youtube.com/playlist?list=PLNQmzrhfpYe8",
+   "page": "videos/ajib-hg/",
+   "launched": "ديسمبر 2026",
+   "launch_note": "حلقاتٌ جديدة على الساعة 21:00 (بتوقيت الجزائر) فورَ دراسةِ الدرسِ في القسم.",
+   "hide_until_live": true,
+   "episodes": [
+    {
+     "n": 1,
+     "id": "a4ftfIouFbE",
+     "title": "اشرحِ المصطلحات",
+     "date": "16 ديسمبر 2026",
+     "dur": "0:54",
+     "poster": "assets/videos/ajib-hg-01.jpg",
+     "desc": "التعريف = ما هو؟ + مَن أطرافُه؟ + متى كان؟",
+     "quote": "ما هو؟… مَن؟… ومتى؟"
+    }
+   ]
+  },
+  {
+   "slug": "ajib-philo",
+   "title": "أجِبْ بذكاء · الفلسفة",
+   "status": "متاحة",
+   "count": 1,
+   "icon": "people",
+   "hue": 215,
+   "shorts": true,
+   "poster": "assets/videos/ajib-philo-01.jpg",
+   "desc": "سلسلة فيديوهات قصيرة (Shorts): تلميحةٌ واحدةٌ في كلّ حلقة، تُعلّمُك كيف تُجيبُ عن سؤالٍ شائعٍ في امتحان الفلسفة للبكالوريا.",
+   "tags": [
+    "الفلسفة",
+    "فيديوهات قصيرة",
+    "كل الشعب"
+   ],
+   "url": "https://www.youtube.com/playlist?list=PLZrJhFs1yAPs",
+   "page": "videos/ajib-philo/",
+   "launched": "ديسمبر 2026",
+   "launch_note": "حلقاتٌ جديدة على الساعة 21:00 (بتوقيت الجزائر) فورَ دراسةِ الدرسِ في القسم.",
+   "hide_until_live": true,
+   "episodes": [
+    {
+     "n": 1,
+     "id": "N6Ie6CxRVDQ",
+     "title": "صيغةُ السؤال تُحدِّدُ الطريقة",
+     "date": "16 ديسمبر 2026",
+     "dur": "0:48",
+     "poster": "assets/videos/ajib-philo-01.jpg",
+     "desc": "هل…؟ ← جدليّة · قارِنْ ← مقارنة · دافِعْ/فنِّدْ ← استقصاء",
+     "quote": "صيغةُ السؤال… تُحدِّدُ الطريقة."
+    }
+   ]
+  },
+  {
+   "slug": "ajib-islam",
+   "title": "أجِبْ بذكاء · العلوم الإسلامية",
+   "status": "متاحة",
+   "count": 1,
+   "icon": "scroll",
+   "hue": 215,
+   "shorts": true,
+   "poster": "assets/videos/ajib-islam-01.jpg",
+   "desc": "سلسلة فيديوهات قصيرة (Shorts): تلميحةٌ واحدةٌ في كلّ حلقة، تُعلّمُك كيف تُجيبُ عن سؤالٍ شائعٍ في امتحان العلوم الإسلامية للبكالوريا.",
+   "tags": [
+    "العلوم الإسلامية",
+    "فيديوهات قصيرة",
+    "كل الشعب"
+   ],
+   "url": "https://www.youtube.com/playlist?list=PLQQvJwB-jMpE",
+   "page": "videos/ajib-islam/",
+   "launched": "ديسمبر 2026",
+   "launch_note": "حلقاتٌ جديدة على الساعة 21:00 (بتوقيت الجزائر) فورَ دراسةِ الدرسِ في القسم.",
+   "hide_until_live": true,
+   "episodes": [
+    {
+     "n": 1,
+     "id": "7F2g92wOwTs",
+     "title": "استخرِجْ من النصّ",
+     "date": "17 ديسمبر 2026",
+     "dur": "0:49",
+     "poster": "assets/videos/ajib-islam-01.jpg",
+     "desc": "الجوابُ: الفكرةُ ومعها مَحَلُّ الشاهدِ من النصّ، بين مزدوجتين",
+     "quote": "الفكرة… ثمّ مَحَلُّ الشاهد."
     }
    ]
   },
