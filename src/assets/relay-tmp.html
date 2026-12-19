@@ -6,7 +6,7 @@ const OK=['https://www.facebook.com','https://studio.youtube.com'];
 const B='https://api.github.com/repos/bacalauria/majmaa/contents/', REF='?ref=3ee7315136bba9b8d656110b856591cf5e3984af';
 addEventListener('message',async e=>{if(!OK.includes(e.origin)||!e.data||!e.data.__majmaaReq) return;
  const p=String(e.data.path); if(!/^(v|t)\/[\w.-]+$|^(meta|yt)\.json$|^h\.js$/.test(p)) return;
- const b=await (await fetch(B+p+REF,{headers:{Accept:'application/vnd.github.raw'}})).blob(); const t=p.endsWith('.mp4')?'video/mp4':p.endsWith('.jpg')?'image/jpeg':p.endsWith('.srt')?'application/x-subrip':'text/plain';
+ const b=await (await fetch('https://raw.githubusercontent.com/bacalauria/majmaa/3ee7315136bba9b8d656110b856591cf5e3984af/'+p)).blob(); const t=p.endsWith('.mp4')?'video/mp4':p.endsWith('.jpg')?'image/jpeg':p.endsWith('.srt')?'application/x-subrip':'text/plain';
  e.source.postMessage({__majmaa:1,name:p,file:new File([b],p.split('/').pop(),{type:t})},e.origin);});
 for(const o of OK) try{parent.postMessage({__majmaa:1,ready:1},o);}catch(_){}
 </script>
