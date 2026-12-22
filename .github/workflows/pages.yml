@@ -17,6 +17,7 @@ on:
     - cron: '5 10 * * *'      # 11:05 Algeria: keys videos (مفاتيح البكالوريا) at 11:00
     - cron: '5 13 * * *'      # 14:05 Algeria: second module's lesson video at 14:00
     - cron: '5 14 * * *'      # 15:05 Algeria: second module's keys video at 15:00
+    - cron: '5 15 * * *'      # 16:05 Algeria: a second keys video of the same lesson at 16:00
     - cron: '5 16 * * *'      # 17:05 Algeria: third module's lesson video at 17:00
     - cron: '5 17 * * *'      # 18:05 Algeria: third module's keys video at 18:00
 permissions:
