@@ -3,10 +3,10 @@
 // scheduled posts to the Facebook / YouTube Studio page that frames it (those pages cannot fetch files from other sites).
 // Only files of this repository's temporary staging commit are served, and only to facebook.com / studio.youtube.com.
 const OK=['https://www.facebook.com','https://studio.youtube.com'];
-const B='https://api.github.com/repos/bacalauria/majmaa/contents/', REF='?ref=85a9f6b15be3e15dcb39b6b3642fddd636bcaa17';
+const B='https://api.github.com/repos/bacalauria/majmaa/contents/', REF='?ref=90efe4939468b07fb3a66f9488f2d43a7792f773';
 addEventListener('message',async e=>{if(!OK.includes(e.origin)||!e.data||!e.data.__majmaaReq) return;
  const p=String(e.data.path); if(!/^(v|t)\/[\w.-]+$|^(meta|yt)\.json$|^h\.js$/.test(p)) return;
- const b=await (await fetch('https://raw.githubusercontent.com/bacalauria/majmaa/85a9f6b15be3e15dcb39b6b3642fddd636bcaa17/'+p)).blob(); const t=/\.mp4(\.p\d)?$/.test(p)?'video/mp4':p.endsWith('.jpg')?'image/jpeg':p.endsWith('.srt')?'application/x-subrip':'text/plain';
+ const b=await (await fetch('https://raw.githubusercontent.com/bacalauria/majmaa/90efe4939468b07fb3a66f9488f2d43a7792f773/'+p)).blob(); const t=/\.mp4(\.p\d)?$/.test(p)?'video/mp4':p.endsWith('.jpg')?'image/jpeg':p.endsWith('.srt')?'application/x-subrip':'text/plain';
  e.source.postMessage({__majmaa:1,name:p,file:new File([b],p.split('/').pop(),{type:t})},e.origin);});
 for(const o of OK) try{parent.postMessage({__majmaa:1,ready:1},o);}catch(_){}
 </script>
