@@ -855,7 +855,7 @@
    "slug": "dhakir",
    "title": "ذاكِرْ بذكاء",
    "status": "متاحة",
-   "count": 35,
+   "count": 36,
    "icon": "key",
    "hue": 150,
    "shorts": true,
@@ -1226,6 +1226,16 @@
      "poster": "assets/videos/dhakir-35.jpg",
      "desc": "مواضيعُ 5 سنوات… وجدولٌ يكشفُ ما يتكرّر",
      "quote": "ما تكرّرَ في البكالوريا… يستحقُّ أن تُتقنَه."
+    },
+    {
+     "n": 36,
+     "id": "ecEznjgpqEs",
+     "title": "لا تقارنْ نفسَك بغيرِك",
+     "date": "17 جانفي 2027",
+     "dur": "0:38",
+     "poster": "assets/videos/dhakir-36.jpg",
+     "desc": "ترى نتيجتَه فقط… فقارِنْ نفسَك بنفسِك",
+     "quote": "قارِنْ نفسَك اليومَ… بنفسِك أمسِ."
     }
    ]
   },
@@ -1484,7 +1494,7 @@
    "slug": "ajib-arab",
    "title": "أجِبْ بذكاء · اللغة العربية",
    "status": "متاحة",
-   "count": 5,
+   "count": 6,
    "icon": "book",
    "hue": 215,
    "shorts": true,
@@ -1550,6 +1560,16 @@
      "poster": "assets/videos/ajib-arab-05.jpg",
      "desc": "ضعْ مكانَها كلمةً مفردة: إن صحَّ المعنى فلها محلّ",
      "quote": "حلّتْ محلَّها كلمةٌ مفردة؟… إذن لها محلّ."
+    },
+    {
+     "n": 6,
+     "id": "A9jtdad9I-M",
+     "title": "الطباقُ أم المقابلة؟",
+     "date": "2 جانفي 2027",
+     "dur": "0:49",
+     "poster": "assets/videos/ajib-arab-06.jpg",
+     "desc": "عُدَّ أزواجَ الأضداد… ولا تنسَ الأثر",
+     "quote": "زوجٌ واحد: طباق… زوجان فأكثر: مقابلة."
     }
    ]
   },
@@ -1557,7 +1577,7 @@
    "slug": "ajib-eng",
    "title": "أجِبْ بذكاء · اللغة الإنجليزية",
    "status": "متاحة",
-   "count": 5,
+   "count": 6,
    "icon": "globe",
    "hue": 215,
    "shorts": true,
@@ -1623,6 +1643,16 @@
      "poster": "assets/videos/ajib-eng-05.jpg",
      "desc": "حدِّدْ نوعَ الكلمة، ثمّ ابحثْ في النصّ عن كلمةٍ من النوعِ نفسِه",
      "quote": "نوعُ الكلمةِ أوّلًا… ثمّ معناها في النصّ."
+    },
+    {
+     "n": 6,
+     "id": "vGwq9ZtFptw",
+     "title": "المبنيُّ للمجهول",
+     "date": "2 جانفي 2027",
+     "dur": "0:52",
+     "poster": "assets/videos/ajib-eng-06.jpg",
+     "desc": "be في زمنِ الفعل، ثمّ التصريفُ الثالث، ثمّ by",
+     "quote": "be + past participle + by"
     }
    ]
   },
@@ -1630,7 +1660,7 @@
    "slug": "ajib-fr",
    "title": "أجِبْ بذكاء · اللغة الفرنسية",
    "status": "متاحة",
-   "count": 5,
+   "count": 6,
    "icon": "globe",
    "hue": 215,
    "shorts": true,
@@ -1696,6 +1726,16 @@
      "poster": "assets/videos/ajib-fr-05.jpg",
      "desc": "المفعولُ به أوّلًا، ثمّ être + participe passé، ثمّ par",
      "quote": "être + participe passé + par"
+    },
+    {
+     "n": 6,
+     "id": "nbOyZGp0ABM",
+     "title": "أدواتُ الربط",
+     "date": "2 جانفي 2027",
+     "dur": "0:54",
+     "poster": "assets/videos/ajib-fr-06.jpg",
+     "desc": "سبب؟ نتيجة؟ تعارض؟ اُنظُرْ إلى ما بعدَ الأداة",
+     "quote": "اُنظُرْ بعدَ الأداة… ثمّ سمِّ العلاقة."
     }
    ]
   },
