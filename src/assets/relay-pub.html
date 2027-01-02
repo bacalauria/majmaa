@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>relay</title><script>
+// TEMPORARY helper, approved by Kamel (2026-10-31), removed right after use: hands the video/cover files of the
+// scheduled posts to the Facebook / YouTube Studio page that frames it. Only files of this repository's temporary
+// staging commits are served, and only to facebook.com / studio.youtube.com.
+const OK=['https://www.facebook.com','https://studio.youtube.com'], M={"m22l": "ac36f984a383509158e9aff1b5e03bca9315f933", "m22a": "9ad0e84fc406efa3a26f330a031f13a7708e6fc8", "m22b": "219ef8a09333a804bb6abcd43f77aa33f2840d4c"};
+addEventListener('message',async e=>{if(!OK.includes(e.origin)||!e.data||!e.data.__majmaaReq) return;
+ const p=String(e.data.path); if(!/^(v|t|y)\/[\w.-]+$|^h\.js$/.test(p)) return;
+ const c=M[(p.match(/\/(m22\w)/)||[])[1]]||M.m22l;
+ const r=await fetch('https://cdn.jsdelivr.net/gh/bacalauria/majmaa@'+c+'/'+p); if(!r.ok) return;
+ const b=await r.blob(); const t=/\.mp4(\.p\d)?$/.test(p)?'video/mp4':p.endsWith('.jpg')?'image/jpeg':p.endsWith('.srt')?'application/x-subrip':'text/plain';
+ e.source.postMessage({__majmaa:1,name:p,file:new File([b],p.split('/').pop(),{type:t})},e.origin);});
+for(const o of OK) try{parent.postMessage({__majmaa:1,ready:1},o);}catch(_){}
+</script>
